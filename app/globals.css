@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --negro-carbon: #0D0D0D;
+  --gris-acero: #C7C7C7;
+  --cafe-cuero: #5A4632;
+  --oro-sutil: #D6A550;
+  --azul-petroleo: #1A3A40;
+  --blanco-puro: #FFFFFF;
+}
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-montserrat font-extrabold tracking-wider;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
